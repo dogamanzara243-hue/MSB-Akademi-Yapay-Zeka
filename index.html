@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102b49">
+  <meta name="description" content="MSB Akademi Yapay Zekâ Modülü – eğitim ve öğrenme asistanı prototipi.">
+  <title>MSB Akademi | Yapay Zekâ Modülü</title><link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="topbar"><a class="brand" href="./"><span class="brand-mark">MSB</span><span><strong>MSB AKADEMİ</strong><small>YAPAY ZEKÂ MODÜLÜ</small></span></a><span class="prototype-label">PROTOTİP</span></header>
+<main class="layout">
+<section class="intro"><p class="eyebrow">EĞİTİM VE ÖĞRENME ASİSTANI</p><h1>Bilgiyi birlikte<br><span>anlayalım.</span></h1><p class="lead">Eğitim konularını açıklamak, kavramları sadeleştirmek ve çalışma notları hazırlamak için tasarlanan akademik asistan arayüzü.</p><div class="notice" role="note"><strong>Demo modu</strong><span>Bu prototip henüz bir yapay zekâ servisine veya kurumsal belge havuzuna bağlı değildir. Gönderdiğiniz metinler işlenmez ve kaydedilmez.</span></div></section>
+<section class="assistant-panel" aria-labelledby="assistant-title"><div class="panel-head"><div><p class="eyebrow">ASİSTAN</p><h2 id="assistant-title">Nasıl yardımcı olayım?</h2></div><span class="online-dot">Arayüz hazır</span></div>
+<div class="mode-list" role="group" aria-label="Çalışma modu"><button class="mode active" type="button" data-mode="explain">Konu anlat</button><button class="mode" type="button" data-mode="summarize">Özetle</button><button class="mode" type="button" data-mode="terms">Kavramları açıkla</button></div>
+<form id="prompt-form"><label for="prompt">Çalışmak istediğiniz konu</label><textarea id="prompt" rows="5" maxlength="2000" placeholder="Örneğin: Ankraj ve ana emniyet noktası kavramlarını açıklar mısın?" required></textarea><div class="form-foot"><span id="char-count">0 / 2000</span><button class="submit" type="submit">Hazırla <span aria-hidden="true">→</span></button></div></form>
+<div id="response" class="response" role="status" aria-live="polite"><div class="response-icon">✳</div><div><strong>Çalışma alanınız hazır</strong><p>Bir çalışma modu seçin ve konu başlığınızı yazın. Bu sürüm yalnızca arayüz akışını gösterir.</p></div></div><p class="source-note">Kaynak gösterimli gerçek yanıtlar, onaylı kaynak havuzu ve güvenli sunucu bağlantısı eklendikten sonra etkinleştirilecektir.</p></section>
+</main><footer><span>MSB AKADEMİ · YAPAY ZEKÂ MODÜLÜ</span><span>Bağımsız modül prototipi</span></footer><script src="assets/js/app.js"></script>
+</body></html>
